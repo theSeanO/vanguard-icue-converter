@@ -11,7 +11,8 @@ file format, with `convert()` being the main loop.
 
 ## Safety
 
-- No server code and no uploads; `connect-src 'none'` blocks network requests from the page.
+- No server code and no uploads.
+- Network requests from the page are blocked.
 - Strict Content Security Policy (`public/_headers`), no third-party code.
 - File and profile names are only ever shown as text, never as HTML.
 - DOCTYPE/entity declarations are refused.

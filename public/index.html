@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vanguard profile converter</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<h1>Vanguard 96 profile converter</h1>
+<p>Converts old Corsair iCUE profiles to work with the Corsair Vanguard 96. Drop your iCUE <code>.cueprofile</code> and <code>.cuefolder</code> exports below. Everything in them will be kept.</p>
+<label id="drop">Drop files here, or click to choose<input id="in" type="file" accept=".cueprofile,.cuefolder" multiple hidden></label>
+<ul id="log" aria-live="polite"></ul>
+<button id="dl" type="button" hidden>Download</button>
+<noscript><p>This tool needs JavaScript.</p></noscript>
+<footer>
+<p><strong>Files are converted in your browser and are never uploaded.</strong></p>
+<p><strong>Use your own exports.</strong> A profile can contain macros and key actions, this tool keeps them as they are. It does not check them for safety.</p>
+<p>Keep your originals! This is an unofficial tool, not affiliated with or endorsed by Corsair. No guarantees or warranties provided.</p>
+</footer>
+</body>
+</html>

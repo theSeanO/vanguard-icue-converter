@@ -1,0 +1,8 @@
+body{font:16px/1.5 system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 16px;color:#1c1c1e;background:#fff}
+#drop{border:2px dashed #999;border-radius:10px;padding:36px;text-align:center;cursor:pointer;display:block}
+#drop.over{border-color:#b00020;background:#fdf0f2}
+button{font:inherit;padding:8px 18px;border-radius:8px;border:0;background:#b00020;color:#fff;cursor:pointer;margin-top:16px}
+li{margin:6px 0}.bad{color:#b00020}
+@media(prefers-color-scheme:dark){body{background:#161618;color:#eee}#drop.over{background:#2a1519}.bad{color:#ff7b8a}}
+footer{margin-top:40px;font-size:13px;opacity:.75}
+li{overflow-wrap:anywhere}

@@ -4,6 +4,8 @@ A static web page that adds the keyboard lighting in old Corsair iCUE `.cueprofi
 and `.cuefolder` profiles to the Vanguard 96 line, keeping everything else. Unofficial and
 not affiliated with Corsair.
 
+The hosted website can be found here: https://icue96.theseano.dev/
+
 ## Reading the code
 
 Everything the page does is in `public/app.js`. The comment at the top explains the
